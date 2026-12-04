@@ -1,0 +1,19 @@
+[project]
+name = "aiengineeringconcepts"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "AnmolSharma-git", email = "148962440+AnmolSharma-git@users.noreply.github.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "ipykernel>=7.3.0",
+]
+
+[project.scripts]
+aiengineeringconcepts = "aiengineeringconcepts:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
